@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SAWKISHOP — Lunettes Premium</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ANNOUNCE BAR -->
+  <div class="announce-bar">
+    <span>Livraison gratuite à domicile &nbsp;·&nbsp; Garantie 2 ans &nbsp;·&nbsp; Retours sous 30 jours</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">SAWKISHOP</a>
+      <ul class="nav-links" id="navLinks">
+        <li><span class="nav-num">00</span><a href="index.html" class="active">Accueil</a></li>
+        <li><span class="nav-num">01</span><a href="shop.html">Shop</a></li>
+        <li><span class="nav-num">02</span><a href="conseil.html">Conseils</a></li>
+        <li><span class="nav-num">03</span><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="panier.html" class="cart-icon" title="Panier">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartBadge2">0</span>
+        </a>
+        <a href="shop.html" class="btn-outline-nav">Commander →</a>
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">Collection Printemps — Été 2025</p>
+      <h1 class="hero-title">L'art de<br><em>voir & être vu</em></h1>
+      <p class="hero-desc">Des montures sélectionnées pour leur caractère. Livrées directement chez vous depuis notre boutique.</p>
+      <div class="hero-actions">
+        <a href="shop.html" class="btn-white">Explorer la collection</a>
+        <a href="conseil.html" class="btn-outline-white">Nos conseils →</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">Scroll</div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="strip-inner">
+      <span><i class="fas fa-truck"></i> Livraison 24–48h</span>
+      <span class="strip-sep">—</span>
+      <span><i class="fas fa-rotate-left"></i> Retours 30 jours</span>
+      <span class="strip-sep">—</span>
+      <span><i class="fas fa-shield-halved"></i> Garantie 2 ans</span>
+      <span class="strip-sep">—</span>
+      <span><i class="fas fa-store"></i> Boutique physique disponible</span>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="sec-categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Nos catégories</h2>
+        <a href="shop.html" class="see-all">Tout voir →</a>
+      </div>
+      <div class="cat-row">
+        <a href="shop.html?cat=soleil" class="cat-tile">
+          <div class="cat-tile-bg cat-bg-soleil"><i class="fas fa-sun"></i></div>
+          <div class="cat-tile-label"><span>Soleil</span><small>UV400 · Polarisé</small></div>
+        </a>
+        <a href="shop.html?cat=vue" class="cat-tile">
+          <div class="cat-tile-bg cat-bg-vue"><i class="fas fa-eye"></i></div>
+          <div class="cat-tile-label"><span>Vue</span><small>Correction optique</small></div>
+        </a>
+        <a href="shop.html?cat=sport" class="cat-tile">
+          <div class="cat-tile-bg cat-bg-sport"><i class="fas fa-person-running"></i></div>
+          <div class="cat-tile-label"><span>Sport</span><small>Performance</small></div>
+        </a>
+        <a href="shop.html?cat=luxe" class="cat-tile">
+          <div class="cat-tile-bg cat-bg-luxe"><i class="fas fa-gem"></i></div>
+          <div class="cat-tile-label"><span>Luxe</span><small>Édition limitée</small></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="sec-products section" style="background:var(--cream);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Populaires en ce moment.</h2>
+        <a href="shop.html" class="see-all">Voir tout →</a>
+      </div>
+      <div class="products-grid" id="featuredProducts"></div>
+    </div>
+  </section>
+
+  <!-- SPLIT BANNER -->
+  <section class="split-banner">
+    <div class="split-left">
+      <div class="split-left-content">
+        <p class="split-tag">Notre boutique</p>
+        <h2>Essayez avant d'acheter</h2>
+        <p>Venez découvrir toute notre collection en boutique. Notre équipe vous guide pour trouver la monture parfaite selon la forme de votre visage.</p>
+        <a href="contact.html" class="btn-light">Nous trouver →</a>
+        <div class="split-details">
+          <div><i class="fas fa-location-dot"></i> Adresse de votre boutique</div>
+          <div><i class="fas fa-clock"></i> Lun – Sam · 9h – 19h</div>
+          <div><i class="fas fa-phone"></i> +XXX XXX XXX</div>
+        </div>
+      </div>
+    </div>
+    <div class="split-right">
+      <div class="split-right-visual">
+        <div class="split-icon-wrap"><i class="fas fa-glasses"></i></div>
+        <div class="split-stats">
+          <div class="split-stat"><strong>200+</strong><span>modèles en boutique</span></div>
+          <div class="split-stat"><strong>4.9/5</strong><span>satisfaction client</span></div>
+          <div class="split-stat"><strong>24h</strong><span>délai de livraison</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec-reviews">
+    <div class="wrap">
+      <div class="sec-head centered">
+        <h2>Ce que disent nos clients</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">« Qualité exceptionnelle, livraison ultra rapide. Je ne commande plus ailleurs. »</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div><strong>Sophie M.</strong><br><small>Cliente depuis 2023</small></div>
+          </div>
+        </div>
+        <div class="review-card review-card--featured">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">« Site très intuitif, j'ai trouvé ma paire en quelques minutes. Les conseils sur les formes de visage sont vraiment utiles. »</p>
+          <div class="review-author">
+            <div class="review-avatar">K</div>
+            <div><strong>Karim B.</strong><br><small>Nouveau client</small></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">« Le conseil personnalisé m'a vraiment aidé à choisir. Je suis ravie de ma paire. »</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div><strong>Amira L.</strong><br><small>Cliente régulière</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="wrap footer-grid">
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="footer-logo">SAWKISHOP</a>
+          <p>Votre boutique de lunettes premium. Qualité, style et livraison à domicile.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="conseil.html">Conseils</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Informations</h5>
+          <ul>
+            <li><a href="#">Livraison & retours</a></li>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p style="font-size:.82rem;color:rgba(255,255,255,.5);margin-bottom:.8rem;">Nouveautés & offres exclusives.</p>
+          <form class="nl-form" onsubmit="subscribeNewsletter(event)">
+            <input type="email" placeholder="votre@email.com" required/>
+            <button type="submit">→</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap footer-bottom-inner">
+        <span>© 2025 SAWKISHOP. Tous droits réservés.</span>
+        <div class="footer-pay">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg"></span></div>
+
+  <script src="data.js"></script>
+  <script src="cart.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop – SAWKISHOP</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">SAWKISHOP</a>
+      <ul class="nav-links" id="navLinks">
+        <li><span class="nav-num">00</span><a href="index.html">Accueil</a></li>
+        <li><span class="nav-num">01</span><a href="shop.html" class="active">Shop</a></li>
+        <li><span class="nav-num">02</span><a href="conseil.html">Conseils</a></li>
+        <li><span class="nav-num">03</span><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="panier.html" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartBadge2">0</span></a>
+        <a href="panier.html" class="btn-outline-nav">Panier →</a>
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="wrap">
+      <p class="section-tag">Notre sélection</p>
+      <h1>La <em>Collection</em></h1>
+      <p>Découvrez nos modèles de lunettes premium — livraison à domicile partout</p>
+      <div class="breadcrumb">
+        <a href="index.html">Accueil</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Shop</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="shop-section section">
+    <div class="container">
+      <div class="shop-controls">
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" id="searchInput" placeholder="Rechercher une lunette..." oninput="filterProducts()"/>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-cat="all" onclick="setCategory(this)">Tous</button>
+          <button class="filter-tab" data-cat="soleil" onclick="setCategory(this)">Soleil</button>
+          <button class="filter-tab" data-cat="vue" onclick="setCategory(this)">Vue</button>
+          <button class="filter-tab" data-cat="sport" onclick="setCategory(this)">Sport</button>
+          <button class="filter-tab" data-cat="luxe" onclick="setCategory(this)">Luxe</button>
+        </div>
+        <div class="sort-bar">
+          <select id="sortSelect" onchange="filterProducts()">
+            <option value="default">Trier par</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix décroissant</option>
+            <option value="name">Nom A–Z</option>
+            <option value="promo">Promotions</option>
+          </select>
+        </div>
+      </div>
+      <p class="results-count" id="resultsCount">Affichage de tous les produits</p>
+      <div class="products-grid" id="shopProducts"></div>
+      <div class="empty-state" id="emptyState" style="display:none">
+        <i class="fas fa-search"></i>
+        <h3>Aucun produit trouvé</h3>
+        <p>Essayez avec d'autres filtres ou termes de recherche</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="wrap footer-grid">
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="footer-logo">SAWKISHOP</a>
+          <p>Votre boutique de lunettes premium.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h5>Navigation</h5><ul><li><a href="index.html">Accueil</a></li><li><a href="shop.html">Shop</a></li><li><a href="conseil.html">Conseils</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h5>Informations</h5><ul><li><a href="#">Livraison & retours</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">FAQ</a></li></ul></div>
+        <div class="footer-col"><h5>Newsletter</h5><form class="nl-form" onsubmit="subscribeNewsletter(event)"><input type="email" placeholder="votre@email.com" required/><button type="submit">→</button></form></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="wrap footer-bottom-inner"><span>© 2025 SAWKISHOP. Tous droits réservés.</span><div class="footer-pay"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-paypal"></i></div></div></div>
+  </footer>
+
+  <div class="modal-overlay" id="productModal" onclick="closeModal(event)">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" onclick="closeModalBtn()"><i class="fas fa-times"></i></button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg"></span></div>
+  <script src="data.js"></script><script src="cart.js"></script><script src="main.js"></script>
+</body>
+</html>
